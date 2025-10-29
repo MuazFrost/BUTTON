@@ -1,0 +1,68 @@
+body {
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius :60px;
+}
+
+button {
+  font-family: Monospace;
+  font-size: 24px;
+  font-weight: bold;
+  background: #c7c7c7;
+  border: none;
+  width: 280px;
+  height: 56px;
+  border-radius: 32px;
+  background: linear-gradient(
+    180deg,
+    rgba(237,237,237,1)0%,
+    rgba(126,126,128,1)100%
+  );
+  transition: background 0.3s ease;
+}
+
+.btn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: none;
+  padding: 6px;
+  border-radius: 50px;
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,1)0%,
+    rgba(112,126,128,1)50%,
+    rgba(216,192,246,1)100%
+  );
+  position: relative;
+  z-index: 0;
+  overflow: visible;
+  box-shadow: 0 8px 12px rgba(216,192,246,0.7);
+}
+
+button:hover{
+  cursor:pointer;
+  background: linear-gradient(
+    180deg,
+    rgba (126,126,128,1)0%,
+    rgba(237,237,237,1)100%
+ );
+}
+
+.text-gradient {
+  background: linear-gradient(
+    180deg,
+    rgba(0,0,0,1)25%,
+    rgba(255,255,255,0.1)100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
